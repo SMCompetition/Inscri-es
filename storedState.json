@@ -1,0 +1,193 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Estreantes Feminina",
+      "minWeight": 70,
+      "maxAge": null,
+      "minAge": 13
+    },
+    {
+      "id": "2",
+      "name": "Estreantes Misto",
+      "minWeight": 70,
+      "maxAge": null,
+      "minAge": 13
+    },
+    {
+      "id": "3",
+      "name": "Novatos Misto",
+      "minWeight": 80,
+      "maxAge": null,
+      "minAge": 13
+    },
+    {
+      "id": "4",
+      "name": "Graduados",
+      "minWeight": 90,
+      "maxAge": null,
+      "minAge": 13
+    },
+    {
+      "id": "5",
+      "name": "Sênior",
+      "minWeight": 90,
+      "maxAge": null,
+      "minAge": 35
+    },
+    {
+      "id": "6",
+      "name": "Super Sênior",
+      "minWeight": 90,
+      "maxAge": null,
+      "minAge": 45
+    },
+    {
+      "id": "7",
+      "name": "Corrida dos Casais",
+      "minWeight": 140,
+      "maxAge": null,
+      "minAge": 13,
+      "type": "duo"
+    },
+    {
+      "id": "8",
+      "name": "Speed Angels",
+      "minWeight": 70,
+      "maxAge": null,
+      "minAge": 13,
+      "gender": "female"
+    },
+    {
+      "id": "9",
+      "name": "Depintor Racing",
+      "minWeight": 80,
+      "maxAge": null,
+      "minAge": 13
+    },
+    {
+      "id": "10",
+      "name": "Maníacos do Kart",
+      "minWeight": 90,
+      "maxAge": null,
+      "minAge": 13
+    }
+  ],
+  "stages": [
+    {
+      "id": "1",
+      "name": "Etapa 1",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 1",
+      "status": "active",
+      "pricePerCategory": 150,
+      "isDoublePoints": false
+    },
+    {
+      "id": "2",
+      "name": "Etapa 2",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 2",
+      "status": "waiting",
+      "pricePerCategory": 150,
+      "isDoublePoints": false
+    },
+    {
+      "id": "3",
+      "name": "Etapa 3",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 3",
+      "status": "waiting",
+      "pricePerCategory": 150,
+      "isDoublePoints": false
+    },
+    {
+      "id": "4",
+      "name": "Etapa 4",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 4",
+      "status": "waiting",
+      "pricePerCategory": 150,
+      "isDoublePoints": false
+    },
+    {
+      "id": "5",
+      "name": "Etapa 5",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 5",
+      "status": "waiting",
+      "pricePerCategory": 150,
+      "isDoublePoints": false
+    },
+    {
+      "id": "6",
+      "name": "Etapa 6",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 6",
+      "status": "waiting",
+      "pricePerCategory": 150,
+      "isDoublePoints": false
+    },
+    {
+      "id": "7",
+      "name": "Etapa 7",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 7",
+      "status": "waiting",
+      "pricePerCategory": 150,
+      "isDoublePoints": false
+    },
+    {
+      "id": "8",
+      "name": "Etapa 8",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 8",
+      "status": "waiting",
+      "pricePerCategory": 150,
+      "isDoublePoints": false
+    },
+    {
+      "id": "9",
+      "name": "Etapa 9",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 9",
+      "status": "waiting",
+      "pricePerCategory": 150,
+      "isDoublePoints": false
+    },
+    {
+      "id": "10",
+      "name": "Etapa 10",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 10",
+      "status": "waiting",
+      "pricePerCategory": 150,
+      "isDoublePoints": false
+    },
+    {
+      "id": "11",
+      "name": "Etapa 11",
+      "date": {},
+      "location": "Kartódromo SM - Etapa 11",
+      "status": "waiting",
+      "pricePerCategory": 150,
+      "isDoublePoints": true
+    }
+  ],
+  "currentView": "login",
+  "pilots": [
+    {
+      "id": "1755211176716",
+      "fullName": "LUIZ EDUARDO R S COVELO",
+      "pilotName": "LUIZ EDUARDO R S COVELO",
+      "email": "lersc2405@gmail.com",
+      "birthDate": "2005-05-14",
+      "phone": "11960310536",
+      "cpf": "00000000000",
+      "password": "1234",
+      "confirmPassword": "1234",
+      "registrationDate": {},
+      "approved": false
+    }
+  ]
+}
